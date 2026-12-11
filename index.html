@@ -555,7 +555,6 @@
                 form.reset();
                 boton.disabled = false;
                 mensaje.replaceChildren(crear('strong', '', '✅ ¡Listo! Tu información se guardó correctamente.'));
-                if (!enServidor) mensaje.appendChild(crear('span', '', ' (Se guardó en este navegador porque el servidor no respondió.)'));
                 mensaje.classList.add('visible');
                 mensaje.scrollIntoView({ behavior: 'smooth', block: 'center' });
 
